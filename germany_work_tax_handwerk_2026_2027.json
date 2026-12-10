@@ -1,0 +1,206 @@
+{
+  "name": "Germany Work, Tax and Handwerk Open Data Pack 2026/2027",
+  "version": "1.0.0",
+  "description": "Open data extracted from five public Press Kits published on 10 December 2026: wages of Polish workers in Germany, Polish construction companies and formal requirements in Germany, statutory tax and benefit figures, mobile upholstery cleaning benchmarks in NRW, and BAFA BEG EM window subsidy rules. Only facts and figures present in the five source pages are included.",
+  "date_created": "2026-12-10",
+  "languages": ["de", "pl", "en"],
+  "author": {
+    "name": "Daniel Bala"
+  },
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "attribution_text": "Daniel Bala, Germany Work, Tax and Handwerk Open Data Pack 2026/2027, CC BY 4.0. Please also link the canonical Press Kit of the dataset you use.",
+  "disclaimer": "Informational data only. Not legal, tax or energy advice. Net amounts are approximations. Subsidy and statutory figures are given as published in the source Press Kits and may change.",
+  "press_kits": [
+    {
+      "id": "sd",
+      "title": "Materiały prasowe: Raport Zarobki Polaków w Niemczech 2026/2027 (PL + DE)",
+      "publisher": "SelfDevelopment",
+      "language": "pl",
+      "canonical_press_kit_url": "https://selfdevelopment.team/blog/prasa-zarobki-polakow-niemcy-2026-2027.html",
+      "source_url": "https://selfdevelopment.team/blog/raport-zarobki-polakow-w-niemczech-2026-2027.html",
+      "csv_file": "sd_wages_germany_2026_2027.csv"
+    },
+    {
+      "id": "nf",
+      "title": "Materiały prasowe: Polskie firmy budowlane i fachowcy w Niemczech 2026/2027",
+      "publisher": "NaszeFirmy.de",
+      "language": "pl",
+      "canonical_press_kit_url": "https://naszefirmy.de/prasa-polskie-firmy-budowlane-niemcy-2026-2027.html",
+      "source_url": "https://naszefirmy.de/prasa-polskie-firmy-budowlane-niemcy-2026-2027.html",
+      "csv_file": "nf_polish_construction_de_2026_2027.csv"
+    },
+    {
+      "id": "db",
+      "title": "Materiały prasowe: Podatki, kwota wolna i zarobki netto w Niemczech 2026/2027",
+      "publisher": "Daniel Bala (danielbala.pl)",
+      "language": "pl",
+      "canonical_press_kit_url": "https://danielbala.pl/blog/prasa-podatki-netto-niemcy-2026-2027/",
+      "source_url": "https://danielbala.pl/blog/prasa-podatki-netto-niemcy-2026-2027/",
+      "csv_file": "db_germany_tax_netto_2026_2027.csv"
+    },
+    {
+      "id": "prj",
+      "title": "Presse & Daten: Mobile Polsterreinigung im Rheinland und NRW 2026/2027",
+      "publisher": "Polsterreinigung Jülich",
+      "language": "de",
+      "canonical_press_kit_url": "https://polsterreinigungjuelich.de/blog/presse-polsterreinigung-nrw-daten-2026-2027.html",
+      "source_url": "https://polsterreinigungjuelich.de/blog/presse-polsterreinigung-nrw-daten-2026-2027.html",
+      "csv_file": "prj_upholstery_nrw_2026_2027.csv"
+    },
+    {
+      "id": "fm24",
+      "title": "Presse & Fakten: BAFA BEG EM Fensterförderung 2026/2027 richtig nutzen",
+      "publisher": "FensterMeister24",
+      "language": "de",
+      "canonical_press_kit_url": "https://fenstermeister24.de/presse-bafa-fensterfoerderung-2026-2027.html",
+      "source_url": "https://fenstermeister24.de/presse-bafa-fensterfoerderung-2026-2027.html",
+      "csv_file": "fm24_bafa_windows_2026_2027.csv"
+    }
+  ],
+  "datasets": {
+    "sd": {
+      "title": "Wages of Polish workers in Germany, ranking of 12 occupations, 2026 and 2027 outlook",
+      "temporal_coverage": "2026-01-01/2027-12-31",
+      "spatial_coverage": "Germany",
+      "report_published": "2026-12-09",
+      "methodology": [
+        "Rates are gross hourly ranges from job offers for Poles in Germany in 2026. The midpoint is the average of the lower and upper bound, not a statistical median.",
+        "Monthly gross is based on 168 paid hours per month, without allowances, per diems or overtime beyond the contract.",
+        "Net amounts use 2026 tax parameters and contributions: person without children, no church tax, statutory health insurance with an average additional contribution (Zusatzbeitrag) of 2.9 percent.",
+        "2027 outlook uses a minimum wage of 14.60 EUR, with net amounts calculated on 2026 parameters."
+      ],
+      "limitations": "A compilation of ranges from job offers, not a representative survey of all Poles in Germany.",
+      "key_facts": {
+        "midpoint_hourly_gross_range_eur": {"min": 14.2, "max": 23},
+        "monthly_gross_range_168h_eur": {"min": 2386, "max": 3864},
+        "monthly_net_range_tax_class_1_eur_approx": {"min": 1703, "max": 2532},
+        "gap_first_to_last_rank_monthly_eur": {"gross": 1478, "net_tax_class_1": 829},
+        "minimum_wage_2026_eur_per_hour": 13.9,
+        "minimum_wage_2027_eur_per_hour": 14.6,
+        "minimum_wage_increase_effect_168h": {"gross_monthly_eur": 117.6, "net_monthly_tax_class_1_eur_approx": 68},
+        "regional_premium": "South (Bavaria, Baden-Wuerttemberg) pays on average 20 percent more than the East (midpoint of ranges, 12 occupations)",
+        "monthly_savings_after_room_and_living_costs": {
+          "assumptions": {"room_eur": 500, "living_costs_eur": 450},
+          "at_minimum_wage_2026_eur_approx": 723,
+          "at_21_eur_per_hour_eur_approx": 1399
+        }
+      },
+      "records": [
+        {"rank": "1", "occupation_pl": "Hydraulik SHK", "occupation_en": "Plumber and HVAC installer (SHK)", "gross_hourly_min_eur": 19, "gross_hourly_max_eur": 27, "gross_hourly_midpoint_eur": 23, "gross_monthly_168h_eur": 3864, "net_monthly_tax_class_1_eur_approx": 2532, "net_monthly_tax_class_3_eur_approx": 2848},
+        {"rank": "2", "occupation_pl": "Elektryk", "occupation_en": "Electrician", "gross_hourly_min_eur": 18, "gross_hourly_max_eur": 25, "gross_hourly_midpoint_eur": 21.5, "gross_monthly_168h_eur": 3612, "net_monthly_tax_class_1_eur_approx": 2395, "net_monthly_tax_class_3_eur_approx": 2697},
+        {"rank": "3", "occupation_pl": "Spawacz MAG i TIG", "occupation_en": "Welder (MAG and TIG)", "gross_hourly_min_eur": 17, "gross_hourly_max_eur": 25, "gross_hourly_midpoint_eur": 21, "gross_monthly_168h_eur": 3528, "net_monthly_tax_class_1_eur_approx": 2349, "net_monthly_tax_class_3_eur_approx": 2646},
+        {"rank": "4", "occupation_pl": "Operator CNC", "occupation_en": "CNC operator", "gross_hourly_min_eur": 17, "gross_hourly_max_eur": 24, "gross_hourly_midpoint_eur": 20.5, "gross_monthly_168h_eur": 3444, "net_monthly_tax_class_1_eur_approx": 2302, "net_monthly_tax_class_3_eur_approx": 2594},
+        {"rank": "5", "occupation_pl": "Murarz", "occupation_en": "Bricklayer", "gross_hourly_min_eur": 17, "gross_hourly_max_eur": 23, "gross_hourly_midpoint_eur": 20, "gross_monthly_168h_eur": 3360, "net_monthly_tax_class_1_eur_approx": 2256, "net_monthly_tax_class_3_eur_approx": 2542},
+        {"rank": "5", "occupation_pl": "Ślusarz", "occupation_en": "Metalworker and fitter", "gross_hourly_min_eur": 17, "gross_hourly_max_eur": 23, "gross_hourly_midpoint_eur": 20, "gross_monthly_168h_eur": 3360, "net_monthly_tax_class_1_eur_approx": 2256, "net_monthly_tax_class_3_eur_approx": 2542},
+        {"rank": "5", "occupation_pl": "Monter suchej zabudowy", "occupation_en": "Drywall installer", "gross_hourly_min_eur": 18, "gross_hourly_max_eur": 22, "gross_hourly_midpoint_eur": 20, "gross_monthly_168h_eur": 3360, "net_monthly_tax_class_1_eur_approx": 2256, "net_monthly_tax_class_3_eur_approx": 2542},
+        {"rank": "8", "occupation_pl": "Dekarz", "occupation_en": "Roofer", "gross_hourly_min_eur": 16, "gross_hourly_max_eur": 22, "gross_hourly_midpoint_eur": 19, "gross_monthly_168h_eur": 3192, "net_monthly_tax_class_1_eur_approx": 2162, "net_monthly_tax_class_3_eur_approx": 2436},
+        {"rank": "9", "occupation_pl": "Kierowca CE", "occupation_en": "Truck driver (licence class CE)", "gross_hourly_min_eur": 16, "gross_hourly_max_eur": 19, "gross_hourly_midpoint_eur": 17.5, "gross_monthly_168h_eur": 2940, "net_monthly_tax_class_1_eur_approx": 2020, "net_monthly_tax_class_3_eur_approx": 2273},
+        {"rank": "10", "occupation_pl": "Magazynier i operator wózka", "occupation_en": "Warehouse worker and forklift operator", "gross_hourly_min_eur": 14.5, "gross_hourly_max_eur": 17.5, "gross_hourly_midpoint_eur": 16, "gross_monthly_168h_eur": 2688, "net_monthly_tax_class_1_eur_approx": 1877, "net_monthly_tax_class_3_eur_approx": 2103},
+        {"rank": "11", "occupation_pl": "Pracownik produkcji", "occupation_en": "Production worker", "gross_hourly_min_eur": 14.5, "gross_hourly_max_eur": 17, "gross_hourly_midpoint_eur": 15.75, "gross_monthly_168h_eur": 2646, "net_monthly_tax_class_1_eur_approx": 1853, "net_monthly_tax_class_3_eur_approx": 2070},
+        {"rank": "12", "occupation_pl": "Pracownik sezonowy i rolnictwo", "occupation_en": "Seasonal and agricultural worker", "gross_hourly_min_eur": 13.9, "gross_hourly_max_eur": 14.5, "gross_hourly_midpoint_eur": 14.2, "gross_monthly_168h_eur": 2386, "net_monthly_tax_class_1_eur_approx": 1703, "net_monthly_tax_class_3_eur_approx": 1867}
+      ]
+    },
+    "nf": {
+      "title": "Polish construction and finishing companies in Germany: catalog size and formal requirements",
+      "temporal_coverage": "2026-12-10",
+      "spatial_coverage": "Germany, with a concentration in North Rhine-Westphalia (NRW)",
+      "methodology": [
+        "Company count is the number of entries in the NaszeFirmy.de catalog on 10 December 2026.",
+        "Formal requirements and the 15 percent construction withholding tax (Bauabzugsteuer, § 48b EStG) are taken from the press kit text and German regulations cited there."
+      ],
+      "limitations": "The catalog count describes one directory, not the total number of Polish companies in Germany. Private contractor data is not part of this dataset.",
+      "records": [
+        {"record_type": "metric", "id": "catalog_company_count", "name_pl": "Liczba firm w katalogu NaszeFirmy.de", "value": 114, "unit": "companies", "legal_basis": null, "as_of_date": "2026-12-10"},
+        {"record_type": "metric", "id": "bauabzugsteuer_rate_without_exemption", "name_pl": "Potrącenie Bauabzugsteuer bez Freistellungsbescheinigung", "value": 15, "unit": "percent of invoice value", "legal_basis": "§ 48b EStG", "as_of_date": "2026-12-10"},
+        {"record_type": "metric", "id": "formal_requirements_count", "name_pl": "Liczba kluczowych formalności legalnego wykonywania usług budowlanych", "value": 4, "unit": "requirements", "legal_basis": null, "as_of_date": "2026-12-10"},
+        {"record_type": "formality", "id": "gewerbeanmeldung", "name_pl": "Gewerbeanmeldung", "description_pl": "Rejestracja jednoosobowej działalności w lokalnym Gewerbeamt. Podstawa do legalnego wystawiania faktur w Niemczech", "legal_basis": null},
+        {"record_type": "formality", "id": "handwerkskammer_hwk", "name_pl": "Handwerkskammer (HWK)", "description_pl": "Wpis do rejestru rzemiosła (Handwerksrolle lub lista bez mistrzostwa). Wymagany przed rozpoczęciem prac budowlanych i wykończeniowych", "legal_basis": null},
+        {"record_type": "formality", "id": "meisterpflicht", "name_pl": "Meisterpflicht", "description_pl": "Weryfikacja, czy zawód wymaga dyplomu mistrza (np. elektryka, dekarstwo). Chroni firmę przed karami i blokadą zleceń w zawodach regulowanych", "legal_basis": null},
+        {"record_type": "formality", "id": "freistellungsbescheinigung", "name_pl": "Freistellungsbescheinigung", "description_pl": "Zaświadczenie z Finanzamtu zwalniające z 15% podatku u źródła. Bez niego zleceniodawca zatrzymuje 15% z każdej faktury budowlanej", "legal_basis": "§ 48b EStG"}
+      ]
+    },
+    "db": {
+      "title": "Germany statutory tax and benefit figures 2026/2027 for employees",
+      "temporal_coverage": "2026/2027",
+      "spatial_coverage": "Germany",
+      "methodology": [
+        "Values are statutory or officially published rates as listed in the press kit. The press kit states that they contain no estimates or percentage conversions."
+      ],
+      "limitations": "Net pay depends on tax class, health insurance fund and hours worked, so no single net amount applies to everyone.",
+      "records": [
+        {"indicator_id": "mindestlohn_2026", "indicator_name_pl": "Płaca minimalna 2026", "indicator_name_de": "gesetzlicher Mindestlohn 2026", "value": 13.9, "unit": "EUR gross per hour", "reference_period": "2026", "legal_basis": "Mindestlohn (stawka ustawowa)"},
+        {"indicator_id": "mindestlohn_2027", "indicator_name_pl": "Płaca minimalna od 01.01.2027", "indicator_name_de": "gesetzlicher Mindestlohn von 01.01.2027", "value": 14.6, "unit": "EUR gross per hour", "reference_period": "from 2027-01-01", "legal_basis": "Mindestlohn (drugi etap podwyżki)"},
+        {"indicator_id": "grundfreibetrag_2026_single", "indicator_name_pl": "Grundfreibetrag 2026 singiel", "indicator_name_de": "Grundfreibetrag 2026 Alleinstehende", "value": 12348, "unit": "EUR", "reference_period": "2026", "legal_basis": "§ 32a EStG"},
+        {"indicator_id": "grundfreibetrag_2026_married_joint", "indicator_name_pl": "Grundfreibetrag 2026 małżeństwo (wspólne rozliczenie)", "indicator_name_de": "Grundfreibetrag 2026 Ehepaare mit Zusammenveranlagung", "value": 24696, "unit": "EUR", "reference_period": "2026", "legal_basis": "§ 32a EStG"},
+        {"indicator_id": "arbeitnehmer_pauschbetrag", "indicator_name_pl": "Arbeitnehmer-Pauschbetrag (ryczałt na koszty uzyskania przychodu)", "indicator_name_de": "Arbeitnehmer-Pauschbetrag", "value": 1230, "unit": "EUR per year", "reference_period": "2026/2027 (scope of the press kit)", "legal_basis": "§ 9a EStG"},
+        {"indicator_id": "minijob_limit_2026_monthly", "indicator_name_pl": "Limit Minijob 2026 miesięcznie", "indicator_name_de": "Verdienstgrenze Minijob 2026 monatlich", "value": 603, "unit": "EUR per month", "reference_period": "2026", "legal_basis": "§ 8 SGB IV"},
+        {"indicator_id": "minijob_limit_2026_annual", "indicator_name_pl": "Limit Minijob 2026 rocznie", "indicator_name_de": "Verdienstgrenze Minijob 2026 jährlich", "value": 7236, "unit": "EUR per year", "reference_period": "2026", "legal_basis": "§ 8 SGB IV"},
+        {"indicator_id": "kindergeld_2026", "indicator_name_pl": "Kindergeld 2026", "indicator_name_de": "Kindergeld 2026", "value": 255, "unit": "EUR per month per child", "reference_period": "2026", "legal_basis": "Oficjalna stawka Familienkasse"}
+      ],
+      "reference_sources": [
+        {"name": "BMAS Mindestlohn", "url": "https://www.bmas.de/DE/Arbeit/Arbeitsrecht/Mindestlohn/mindestlohn.html"},
+        {"name": "EStG § 32a and § 9a", "url": "https://www.gesetze-im-internet.de/estg/"},
+        {"name": "SGB IV § 8", "url": "https://www.gesetze-im-internet.de/sgb_4/__8.html"},
+        {"name": "Kindergeld, Familienkasse", "url": "https://www.arbeitsagentur.de/familie-und-kinder/kindergeld-verstehen"}
+      ]
+    },
+    "prj": {
+      "title": "Mobile upholstery cleaning in the Rhineland and NRW: duration, drying time and method comparison",
+      "temporal_coverage": "2026/2027",
+      "spatial_coverage": "Rhineland and NRW: Jülich, Düren, Aachen, Köln, Erftstadt, Kerpen",
+      "methodology": [
+        "Orientation values come from the daily practice of mobile spray extraction by one business and apply to textile upholstery after a material check."
+      ],
+      "limitations": "Experience values of a single business, not a representative study. Times are ranges, not guarantees. Thick cushions, cool rooms and humid weather extend drying. Leather cleaning is not a standard service. Even with a professional service the result depends on material, age of stains and pre-treatment, and there is no guarantee of complete stain removal.",
+      "records": [
+        {"record_type": "metric", "id": "on_site_duration", "name_en": "On-site job duration (sofa or mattress)", "value_min": 1, "value_max": 2, "unit": "hours", "value_text_de": "meist 1 bis 2 Stunden", "influencing_factors_de": "Größe, Verschmutzung, Zahl der Teile"},
+        {"record_type": "metric", "id": "drying_time_sofa_armchair", "name_en": "Drying time sofa and armchair", "value_min": 8, "value_max": 16, "unit": "hours", "value_text_de": "meist 8 bis 16 Stunden", "influencing_factors_de": "Polsterdicke, Raumtemperatur, Lüften"},
+        {"record_type": "metric", "id": "drying_time_mattress", "name_en": "Drying time mattress", "value_min": 8, "value_max": 16, "unit": "hours", "value_text_de": "meist 8 bis 16 Stunden", "influencing_factors_de": "Materialaufbau, Luftzirkulation"},
+        {"record_type": "metric", "id": "method", "name_en": "Cleaning method", "value_min": null, "value_max": null, "unit": null, "value_text_de": "Sprühextraktion mit Klarspülgang", "influencing_factors_de": "Materialtest vorab"},
+        {"record_type": "metric", "id": "pricing_model", "name_en": "Pricing model", "value_min": null, "value_max": null, "unit": null, "value_text_de": "Festpreis nach Fotos", "influencing_factors_de": "Material, Umfang, Anfahrt"},
+        {"record_type": "metric", "id": "service_area_places", "name_en": "Number of places in the service area", "value_min": 6, "value_max": 6, "unit": "places", "value_text_de": "Jülich, Düren, Aachen, Köln, Erftstadt, Kerpen", "influencing_factors_de": null},
+        {"record_type": "comparison_loan_device", "id": "residual_moisture", "name_en": "Residual moisture: rental device", "value_text_de": "hängt stark von Gerät und Bedienung ab, bei zu viel Wasser bleibt der Schaumstoff lange nass"},
+        {"record_type": "comparison_loan_device", "id": "soaking_risk", "name_en": "Soaking risk: rental device", "value_text_de": "bei Sofa und Matratze höher, weil Wasser tief in die Polsterung ziehen kann"},
+        {"record_type": "comparison_loan_device", "id": "chemistry", "name_en": "Cleaning chemistry: rental device", "value_text_de": "Handelsübliche Reiniger, Mengen und Spülung liegen in Ihrer Verantwortung"},
+        {"record_type": "comparison_loan_device", "id": "effort", "name_en": "Effort: rental device", "value_text_de": "Abholung, Rückgabe, Einarbeitung und das eigene Zeitfenster"},
+        {"record_type": "comparison_mobile_service", "id": "residual_moisture", "name_en": "Residual moisture: mobile professional service", "value_text_de": "kontrolliertes Einsprühen und kräftiges Absaugen, dazu ein Klarspülgang gegen Rückstände"},
+        {"record_type": "comparison_mobile_service", "id": "soaking_risk", "name_en": "Soaking risk: mobile professional service", "value_text_de": "wird durch Dosierung und Absaugleistung vermieden"},
+        {"record_type": "comparison_mobile_service", "id": "chemistry", "name_en": "Cleaning chemistry: mobile professional service", "value_text_de": "Reinigungslösung abgestimmt auf Material und, nach Absprache, für Haushalte mit Kindern und Haustieren ausgewählt"},
+        {"record_type": "comparison_mobile_service", "id": "effort", "name_en": "Effort: mobile professional service", "value_text_de": "Wir kommen mit der Ausrüstung zu Ihnen, Sie planen nur den Termin"}
+      ]
+    },
+    "fm24": {
+      "title": "BAFA BEG EM window subsidy 2026/2027: rates, cost caps, maximum grants and technical requirement",
+      "temporal_coverage": "2026-07-21/2027-12-31",
+      "spatial_coverage": "Germany",
+      "methodology": [
+        "Figures refer to the Federal Funding for Efficient Buildings, individual measures (BEG EM), for residential buildings as of 21 July 2026.",
+        "Worked examples reproduce the table in the press release and can be recomputed from the parameters."
+      ],
+      "limitations": "Information without guarantee (ohne Gewähr). The actual subsidy depends on the individual application, real costs and approval by BAFA. An energy efficiency expert is required for the application. The data does not replace legal or energy advice.",
+      "process_order": [
+        "Conclude the supply or service contract with a suspensive or resolutive condition that makes it dependent on the funding decision.",
+        "Submit the BAFA application through an energy efficiency expert (EEE).",
+        "Only afterwards start the works and install the windows."
+      ],
+      "records": [
+        {"record_type": "parameter", "id": "base_rate", "name_en": "Base subsidy rate", "value": 15, "unit": "percent", "valid_from": "2026-07-21"},
+        {"record_type": "parameter", "id": "isfp_bonus_rate", "name_en": "iSFP bonus rate (only on cost share between 30000 and 60000 EUR)", "value": 5, "unit": "percent", "valid_from": "2026-07-21"},
+        {"record_type": "parameter", "id": "eligible_cost_cap_without_isfp", "name_en": "Eligible cost cap per dwelling unit without iSFP", "value": 30000, "unit": "EUR per dwelling unit", "valid_from": "2026-07-21"},
+        {"record_type": "parameter", "id": "eligible_cost_cap_with_isfp", "name_en": "Eligible cost cap per dwelling unit with iSFP", "value": 60000, "unit": "EUR per dwelling unit", "valid_from": "2026-07-21"},
+        {"record_type": "parameter", "id": "max_grant_without_isfp", "name_en": "Maximum grant without iSFP", "value": 4500, "unit": "EUR", "calculation_note": "15 percent of 30000", "valid_from": "2026-07-21"},
+        {"record_type": "parameter", "id": "max_grant_with_isfp", "name_en": "Maximum grant with iSFP per dwelling unit", "value": 10500, "unit": "EUR", "calculation_note": "9000 (15 percent of 60000) plus 1500 (5 percent of the 30000 above the base cap)", "valid_from": "2026-07-21"},
+        {"record_type": "parameter", "id": "uw_max", "name_en": "Maximum thermal transmittance of windows (Uw)", "value": 0.95, "unit": "W/m²K", "valid_from": "2026-07-21"},
+        {"record_type": "example", "id": "example_20000_no_isfp", "eligible_costs_eur": 20000, "isfp_present": false, "grant_eur": 3000, "calculation_note": "15 percent of 20000"},
+        {"record_type": "example", "id": "example_30000_no_isfp", "eligible_costs_eur": 30000, "isfp_present": false, "grant_eur": 4500, "calculation_note": "15 percent of 30000"},
+        {"record_type": "example", "id": "example_30000_with_isfp", "eligible_costs_eur": 30000, "isfp_present": true, "grant_eur": 4500, "calculation_note": "15 percent of 30000; no bonus because costs do not exceed 30000"},
+        {"record_type": "example", "id": "example_45000_with_isfp", "eligible_costs_eur": 45000, "isfp_present": true, "grant_eur": 7500, "calculation_note": "6750 (15 percent of 45000) plus 750 (5 percent of 15000)"},
+        {"record_type": "example", "id": "example_60000_with_isfp", "eligible_costs_eur": 60000, "isfp_present": true, "grant_eur": 10500, "calculation_note": "9000 (15 percent of 60000) plus 1500 (5 percent of 30000)"}
+      ]
+    }
+  }
+}
