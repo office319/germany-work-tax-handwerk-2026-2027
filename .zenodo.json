@@ -1,0 +1,17 @@
+{
+  "title": "Germany Labor Market, Wages, Net Taxes, Construction B2B & BAFA Subsidies 2026/2027 (Open Dataset)",
+  "upload_type": "dataset",
+  "description": "Structured open datasets (CSV + JSON, CC BY 4.0) covering statutory German minimum wages 2026-2027 (MiLoG), net tax parameters (Grundfreibetrag, Kindergeld, Steuerklassen), Polish construction subcontractor regulations in Germany (A1, 48b EStG, 13b UStG), BAFA BEG EM window subsidies, and NRW upholstery service benchmarks.",
+  "creators": [
+    {"name": "Bala, Daniel", "affiliation": "SelfDevelopment / NaszeFirmy.de, Juelich, Germany"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["Germany", "minimum wage", "Mindestlohn 2026", "Kindergeld 2026", "BAFA", "Handwerk", "open data", "labor market"],
+  "related_identifiers": [
+    {"identifier": "https://selfdevelopment.team/blog/prasa-zarobki-polakow-niemcy-2026-2027.html", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://naszefirmy.de/prasa-polskie-firmy-budowlane-niemcy-2026-2027.html", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://danielbala.pl/blog/prasa-podatki-netto-niemcy-2026-2027/", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://polsterreinigungjuelich.de/blog/presse-polsterreinigung-nrw-daten-2026-2027.html", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "https://fenstermeister24.de/presse-bafa-fensterfoerderung-2026-2027.html", "relation": "isSupplementTo", "scheme": "url"}
+  ]
+}
